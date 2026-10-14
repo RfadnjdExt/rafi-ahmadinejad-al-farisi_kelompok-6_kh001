@@ -1,4 +1,5 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET"/>
     <application
         android:label="rafi_ahmadinejad_al_farisi_kelompok_6_kh001"
         android:name="${applicationName}"
